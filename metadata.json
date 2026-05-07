@@ -1,0 +1,8 @@
+{
+  "name": "Volleyball Search",
+  "description": "App para encontrar e criar jogos e treinos de vôlei em tempo real, com mapa interativo, posts sociais e busca de perfis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
